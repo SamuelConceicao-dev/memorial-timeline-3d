@@ -73,12 +73,15 @@ loadingManager.onLoad = () => {
     capituloUm(camera, capitulo, renderer, canvasContainer, luzes, sol);
     ativarCapitulo(camera, "#chapter-2", luzes.jardim, luzes.sala, 0, 0.8, coords.sala);
     ativarCapitulo(camera, "#chapter-3", luzes.sala, luzes.escritorio, 0, 2, coords.escritorio);
-    ativarCapitulo(camera, "#chapter-4", luzes.escritorio, luzes.quartoMP, 0, 3, coords.MP);
-    ativarCapitulo(camera, "#chapter-5", luzes.quartoMP, luzes.escritorio, 0, 3, coords.escritorio);
+    ativarCapitulo(camera, "#chapter-4", luzes.escritorio, luzes.sala, 0, 0.8, coords.sala);
+    ativarCapitulo(camera, "#chapter-5", luzes.sala, luzes.escritorio, 0, 2, coords.escritorio);
     ativarCapitulo(camera, "#chapter-6", luzes.escritorio, luzes.quartoMP, 0, 3, coords.MP);
-    ativarCapitulo(camera, "#chapter-7", luzes.quartoMP, luzes.cozinha, 0, 0.9, coords.cozinha);
-    ativarCapitulo(camera, "#chapter-8", luzes.cozinha, luzes.quartoMP, 0, 3, coords.MP);
-    ativarCapitulo(camera, "#chapter-9", luzes.quartoMP, luzes.quintal, 0, 0.7, coords.quintal);
+    ativarCapitulo(camera, "#chapter-7", luzes.quartoMP, luzes.escritorio, 0, 3, coords.escritorio);
+    ativarCapitulo(camera, "#chapter-8", luzes.escritorio, luzes.quartoMP, 0, 3, coords.MP);
+    ativarCapitulo(camera, "#chapter-9", luzes.quartoMP, luzes.cozinha, 0, 0.9, coords.cozinha);
+    ativarCapitulo(camera, "#chapter-10", luzes.cozinha, luzes.quartoMP, 0, 3, coords.MP);
+    ativarCapitulo(camera, "#chapter-11", luzes.cozinha, luzes.quartoMP, 0, 3, coords.MP);
+    ativarCapitulo(camera, "#chapter-12", luzes.quartoMP, luzes.quintal, 0, 0.7, coords.quintal);
 };
 
 /* Ele observa um objeto e executa uma função sempre que esse objeto muda */

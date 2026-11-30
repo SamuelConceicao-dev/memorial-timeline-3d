@@ -35,19 +35,19 @@ export function criarLuzes(scene){
 
     // JARDIM //
     //Cor, intensidade e raio
-    const pointLight1 = new THREE.PointLight(0x5FD32E, 5, 2);
+    const pointLight1 = new THREE.PointLight(0xFFFFFF, 5, 2);
     pointLight1.position.set(0, 0.1, 4);
     scene.add(pointLight1);
     
-    const pointLight2 = new THREE.PointLight(0x5FD32E, 5, 1);
+    const pointLight2 = new THREE.PointLight(0xFFFFFF, 5, 1);
     pointLight2.position.set(1, 0.1, 3.8);
     scene.add(pointLight2);
     
-    const pointLight3 = new THREE.PointLight(0x5FD32E, 5, 1);
+    const pointLight3 = new THREE.PointLight(0xFFFFFF, 5, 1);
     pointLight3.position.set(-1, 0.1, 3.9);
     scene.add(pointLight3);
     
-    const pointLight4 = new THREE.PointLight(0x5FD32E, 5, 1);
+    const pointLight4 = new THREE.PointLight(0xFFFFFF, 5, 1);
     pointLight4.position.set(-1, 0.1, 4.3);
     scene.add(pointLight4);
     
@@ -117,15 +117,15 @@ export function criarLuzes(scene){
 
     // QUINTAL //
     
-    const pointLight15 = new THREE.PointLight(0xFFFFFF, 1.2, 1);
+    const pointLight15 = new THREE.PointLight(0x5FD32E, 1.2, 1);
     pointLight15.position.set(-0.6, 0.1, -3);
     scene.add(pointLight15);
     
-    const pointLight16 = new THREE.PointLight(0xFFFFFF, 1.2, 1);
+    const pointLight16 = new THREE.PointLight(0x5FD32E, 1.2, 1);
     pointLight16.position.set(0.3, 0.1, -3);
     scene.add(pointLight16);
     
-    const pointLight17 = new THREE.PointLight(0xFFFFFF, 1.2, 1);
+    const pointLight17 = new THREE.PointLight(0x5FD32E, 1.2, 1);
     pointLight17.position.set(0.9, 0.1, -3);
     scene.add(pointLight17);
 
