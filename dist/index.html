@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/linha-do-tempo/assets/svg/memorial_favicon0.png" type="image/x-icon">
+    <title>Linha do Tempo</title>
+    <script type="module" crossorigin src="/linha-do-tempo/assets/index-ClZlq_1j.js"></script>
+    <link rel="stylesheet" crossorigin href="/linha-do-tempo/assets/index-BODFtNKP.css">
+  </head>
+
+<body class="loading">
+
+    <!-- Menu de Navegação -->
+    <nav class="site-nav" id="siteNav">
+        <!-- LOGO — SVG temporário, troque pela sua arte final -->
+        <a href="https://memorialmariadapenha.com.br/" class="site-nav__brand" aria-label="Página inicial">
+            <img src="assets/svg/Logo_Horizontal_ V2.svg" alt="">
+        </a>
+
+        <!-- LINKS — lista de páginas do site -->
+        <ul class="site-nav__links" id="siteNavLinks">
+            <li><a href="https://memorialmariadapenha.com.br/">Inicio</a></li>
+            <li id="ativa"><a href="#">Linha do Tempo</a></li>
+            <li><a href="https://memorialmariadapenha.com.br/o-caso/">O Caso</a></li>
+            <li><a href="https://memorialmariadapenha.com.br/acervo-digital/">Acervo Documental</a></li>
+            <li><a href="https://memorialmariadapenha.com.br/visita-virtual/">Visita Virtual</a></li>
+        </ul>
+
+  <!-- BOTÃO HAMBURGUER — só visível abaixo do breakpoint -->
+  <button class="site-nav__toggle" id="siteNavToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="siteNavLinks">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+
+    <div id="loading-screen">
+        <div class="loading-content">
+            <img src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20id='Layer_2'%20data-name='Layer%202'%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20841.89%20595.28'%3e%3cdefs%3e%3cstyle%3e%20.cls-1%20{%20fill:%20%23fff;%20}%20%3c/style%3e%3c/defs%3e%3cpolygon%20class='cls-1'%20points='198.15%20282.6%20432.91%20282.6%20432.91%20119.86%20198.15%20214.83%20198.15%20282.6'/%3e%3cpolygon%20class='cls-1'%20points='440.35%20282.43%20700.72%20283.36%20700.72%20234.36%20440.35%20234.36%20440.35%20282.43'/%3e%3crect%20class='cls-1'%20x='432.91'%20y='186.37'%20width='364.68'%20height='40.99'%20transform='translate(1230.5%20413.73)%20rotate(180)'/%3e%3cpolygon%20class='cls-1'%20points='432.91%20178.93%20558.78%20178.93%20558.78%20154.3%20432.91%20119.86%20432.91%20178.93'/%3e%3crect%20class='cls-1'%20x='788.47'%20y='227.36'%20width='9.12'%20height='56'/%3e%3cpolygon%20class='cls-1'%20points='797.59%20186.37%20566.22%20186.37%20566.22%20169.75%20771.95%20169.75%20797.59%20186.37'/%3e%3cpath%20class='cls-1'%20d='M22.65,290.8v184.62h796.6v-184.62H22.65ZM491.41,466.14h-54.2v-163.69h54.2v163.69ZM808.83,466.14h-155.34v-163.69h155.34v163.69Z'/%3e%3c/svg%3e" alt="Imagem vetorizada da casa de Maria da Penha">
+            <div class="loading-bar">
+                <div id="loading-progress"></div>
+            </div>
+            <p id="loading-text">Carregando...</p>
+            <!-- 
+            <span id="loading-percentage">0%</span>
+            -->
+        </div>
+    </div>
+
+    <div class="canvas-container">
+        <canvas class="webgl"></canvas>
+    </div>
+    
+    <section class="vazio-1">
+        <div id="instrução-inicial">
+            <h3>Role para baixo</h3>
+        </div>
+    </section>
+    
+    <div class="vazio-2"></div>
+
+        <section class="story-book">
+
+            <section class="chapter" id="chapter-1">
+                <div id="linha-1"></div>
+                
+                <div class="timeline-item">
+                    <div class="ano">
+                        <div class="dot"></div>
+                        <h2>1945</h2>   
+                    </div>
+                
+                    <div class="texto">      
+                        <h3>1° de Fevereiro</h3>
+                        <p>Maria da Penha Maia Fernandes nasceu em Fortaleza, Ceará, no dia 1 de fevereiro de 1945. Cresceu em uma família de classe média, e estudou em colégio de freira, apenas com meninas na sala de aula, o que era normal na época.</p>
+                        <div class="image-frame">
+                            <a href="" target="_blank"><img src="/linha-do-tempo/assets/maria_da_penha_bebe-DUgtVUbJ.jpg" alt="Foto de Maria da Penha bebê"></a>
+                            <p class="legenda">Maria da Penha bebê</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </section>
+
+            <section class="chapter" id="chapter-2">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1953</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3>1° de Fevereiro</h3>
+                    <p>Maria da Penha realiza sua primeira comunhão.</p>
+                    <div class="image-frame  horizontal-image">
+                        <a href="" target="_blank"><img src="/linha-do-tempo/assets/primeira_comunhao-Dk_YazLD.jpg" alt="Maria da Penha em sua primeira comunhão"></a>
+                        <p class="legenda">Maria da Penha em sua primeira comunhão</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter" id="chapter-3">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1962</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Maria da Penha completa seu Curso Científico (equivalente ao atual Ensino Médio) no colégio Juvenal de Carvalho.</p>
+                    <div class="image-frame">
+                        <a href="https://memorialmariadapenha.com.br/acervo/retrato-3x4-maria-da-penha-14/" target="_blank"><img src="/linha-do-tempo/assets/ensino-medio-conlusao-CLUCYyt6.jpg" alt="Foto de Maria da Penha tirada em comemoração à conclusão do Curso Científico"></a>
+                        <p class="legenda">Maria da Penha comemorando a conclusão do Curso Científico</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter" id="chapter-4">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1963</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3>20 de Abril de 1963</h3>
+                    <p>Maria da Penha participa de uma carreata da faculdade como Rainha dos Calouros.</p>
+                    <div class="image-frame horizontal-image">
+                        <a href="https://memorialmariadapenha.com.br/acervo/fotografia-3-maria-da-penha-como-rainha-dos-calouros/" target="_blank"><img src="/linha-do-tempo/assets/mp-rainha-dos-calouros-ByuuLgMj.jpg" alt="Foto de Maria da Penha posando para uma foto como Rainha dos Calouros"></a>
+                        <p class="legenda">Maria da Penha posa para foto como Rainha dos Calouros</p>
+                    </div>
+                    <div class="image-frame horizontal-image">
+                        <a href="https://memorialmariadapenha.com.br/acervo/fotografia-4-maria-da-penha-como-rainha-dos-calouros/" target="_blank"><img src="/linha-do-tempo/assets/mp-rainha-dos-calouros-2-DoCNsDoz.jpg" alt="Foto de Maria da Penha em uma carreata da faculdade em cima de um carro como Rainha dos Calouros"></a>
+                        <p class="legenda">Carreata da faculdade com Maria da Penha como Rainha dos Calouros</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter" id="chapter-5">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1966</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Maria da Penha se forma na Faculdade de Farmácia e Bioquímica da Universidade Federal do Ceará.</p>
+                    <div class="image-frame">
+                        <a href="https://memorialmariadapenha.com.br/acervo/fotografia-1-maria-da-penha-formatura/" target="_blank"><img src="/linha-do-tempo/assets/formatura-DkO7CPEu.jpg" alt="Maria da Penha de beca em sua formatura"></a>
+                        <p class="legenda">Maria da Penha em sua formatura</p>
+                    </div>
+                    <div class="image-frame horizontal-image">
+                        <a href="" target="_blank"><img src="/linha-do-tempo/assets/maria-da-penha-quimica-CYFl_cOI.jpg" alt="Maria da Penha manipulando equipamentos de laboratório"></a>
+                        <p class="legenda">Maria da Penha manipulando equipamentos de laboratório</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1973</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Maria da Penha viaja para São Paulo para dar inicio à sua pós-graduação.</p>
+                    <div class="image-frame horizontal-image">
+                        <a href="" target="_blank"><img src="/linha-do-tempo/assets/carteirinha-posgrad-CqwKg67a.jpg" alt="Cartão de Identificação de estudante da Universidade de São Paulo"></a>
+                        <p class="legenda">Cartão de Identificação de estudante da Universidade de São Paulo</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="chapter" id="chapter-6">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1974</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Maria da Penha conhece o agressor enquanto cursava o mestrado em São Paulo. Na época, ele fazia pós-graduação em Economia na mesma universidade. Foi nesse ano que eles começaram a namorar.</p>
+                </div>
+            </section>
+
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1976</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Maria da Penha e o agressor se casam.</p>
+                </div>
+            </section>
+
+            <section class="chapter" id="chapter-7">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1977</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Concluiu seu mestrado em Parasitologia em Análises Clínicas na Faculdade de Ciências Farmacêuticas da Universidade de São Paulo.</p>
+                    <div class="image-frame">
+                        <a href="https://memorialmariadapenha.com.br/acervo/capa-do-mestrado-de-maria-da-penha/" target="_blank"><img src="/linha-do-tempo/assets/mestrado-mp-capa-DM__2gCS.jpg" alt="Capa da dissertação de mestrado de Maria da Penha com o titulo de 'Contribuição para o estudo comparativo de processos de exames de fezes: importância da turbidez'"></a>
+                        <p class="legenda">Capa da dissertação de mestrado de Maria da Penha</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter" id="chapter-8">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1983</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3>O atentado</h3>
+                    <p>Maria da Penha foi vítima de duas tentativas de feminicídio. Na primeira, no dia <strong>29 de Maio de 1983</strong>, seu marido tentou matá-la com um tiro de espingarda em suas costas enquanto ela dormia. Como resultado dessa agressão, Maria da Penha ficou paraplégica devido a lesões irreversíveis na terceira e quarta vértebras torácicas, laceração na dura-máter e destruição de um terço da medula à esquerda – constam-se ainda outras complicações físicas e traumas psicológicos.</p>
+                    <div class="image-frame horizontal-image">
+                        <a href="" target="_blank"><img src="/linha-do-tempo/assets/raio-x-D_7wv5DF.jpg" alt="Imagem do Raio-X de Maria da Penha após a tentativa de homicídio"></a>
+                        <p class="legenda">Imagem do Raio-X de Maria da Penha após a tentativa de homicídio </p> 
+                    </div>
+                    <p>Quatro meses depois, quando Maria da Penha voltou para casa – após duas cirurgias, internações e tratamentos –, ele a manteve em cárcere privado durante 15 dias e tentou eletrocutá-la durante o banho.</p>
+                </div>
+            </section>
+
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1984</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Maria da Penha consegue deixar a residência com as três filhas depois de obter autorização judicial para a separação de corpos.</p>
+                </div>
+            </section>
+
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1991</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3>3 de Maio de 1991</h3>
+                    <p>Acontece o primeiro julgamento do agressor, oito anos após o crime. O agressor foi sentenciado a 15 anos de prisão, mas, devido a recursos solicitados pela defesa, saiu do fórum em liberdade.</p>
+                </div>
+            </section>
+
+            <section class="chapter" id="chapter-9">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1994</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Maria da Penha publica o livro: "Sobrevivi... Posso Contar", no qual relata a sua história e o andamento dos processos contra seu ex-marido.</p>
+                    <div class="image-frame">
+                        <a href="https://memorialmariadapenha.com.br/acervo/capa-do-livro-sobrevivi-posso-contar-de-maria-da-penha/" target="_blank"><img src="/linha-do-tempo/assets/sobrevivi-possso-contar-capa-Cx49hOYE.jpg" alt="Capa do livro 'Sobrevivi... posso contar'"></a>
+                        <p class="legenda">Capa do livro "Sobrevivi... posso contar"</p>
+                    </div>
+                </div>
+            </section> 
+            
+            <section class="chapter" id="chapter-10">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1996</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Ocorre o segundo julgamento do agressor, no qual o acusado foi condenado a 10 anos e 6 meses de prisão. Porém, sob a alegação de irregularidades processuais, mais uma vez a sentença não foi cumprida.</p>
+                    <div class="image-frame">
+                        <a href="" target="_blank"><img src="/linha-do-tempo/assets/manchete_segundo_julgamento-CG8MvB6J.jpg" alt="Manchete de jornal com o titulo 'OEA condena Brasil por violência doméstica'"></a>
+                        <p class="legenda">Manchete de jornal sobre o segundo julgamento do agressor de Maria da Penha</p> 
+                    </div>
+                </div>
+            </section>
+        
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>1998</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Maria da Penha consegue que o seu caso tenha repercussão internacional, quando acionou o Centro pela Justiça e o Direito Internacional (CEJIL) e o Comitê Latino Americano e do Caribe para a Defesa dos Direitos da Mulher (CLADEM). Esses órgãos denunciaram o caso para a Comissão Interamericana de Direitos Humanos da Organização dos Estados Americanos (CIDH/OEA).</p>
+                    <div class="image-frame">
+                        <a href="" target="_blank"><img src="/linha-do-tempo/assets/OEA_Jornal_Manchete-DAjjQoHL.jpg" alt="Manchete de jornal com o titulo 'Caso Penha recebe repercussão internacional junto à OEA'"></a>
+                        <p class="legenda">Manchete de jornal sobre a condenação do Brasil por violência doméstica</p> 
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>2001</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>O caso é solucionado quando o Estado brasileiro foi condenado por omissão e negligência. O Brasil teve que assumir o compromisso de reformular suas leis e políticas em relação à violência doméstica. O Estado do Ceará chegou a pagar uma indenização a Maria da Penha.</p>
+                    <div class="image-frame">
+                        <a href="" target="_blank"><img src="/linha-do-tempo/assets/machete_condenacao_oea-D3ArnIPX.jpg" alt="Manchete de jornal com o titulo 'OEA condena Brasil por violência doméstica'"></a>
+                        <p class="legenda">Manchete de jornal sobre a condenação do Brasil por violência doméstica</p> 
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter" id="chapter-11">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>2002</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>Dezenove anos e três meses depois de tentar matar Maria da Penha, o assassino foi preso em Natal, no Rio Grande do Norte. A prisão ocorreu um ano e dez meses depois de o Brasil ter sido condenado pela corte interamericana e sete meses antes da prescrição da pena.</p>
+                </div>
+            </section> 
+            
+            <section class="chapter" id="chapter-12">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>2006</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3>7 de agosto de 2006</h3>
+                    <p>É sancionada a Lei Maria da Penha (formalmente Lei Número 11.340) no dia 7 de agosto de 2006, aprovada por unanimidade na Câmara dos Deputados e no Senado Federal.</p>
+                </div>
+            </section>
+        
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>2009</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>É fundado o Instituto Maria da Penha em Fortaleza, Ceará. <br>Criado a partir da luta que deu origem à Lei Maria da Penha (Lei nº 11.340/2006), o Instituto Maria da Penha atua para fortalecer a prevenção e o enfrentamento da violência doméstica e familiar contra a mulher. Seu trabalho promove a aplicação efetiva da lei, acompanha a implementação de políticas públicas e incentiva práticas voltadas à garantia de direitos, contribuindo para a construção de uma sociedade livre de violência contra as mulheres.</p>
+                    <div class="image-frame">
+                        <a href="https://memorialmariadapenha.com.br/acervo/isotipo-do-instituto-maria-da-penha/" target="_blank"><img src="/linha-do-tempo/assets/instituto-mp-logo-BRiwNSRG.jpg" alt="Logo do Instituto Maria da Penha"></a>
+                        <p class="legenda">Logo do Instituto Maria da Penha</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>2017</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3>29 de setembro de 2017</h3>
+                    <p>Maria da Penha recebeu o Troféu Sereia de Ouro durante a 47ª edição da premiação realizada no Theatro José de Alencar, em Fortaleza. A honraria é concedida pelo Grupo Edson Queiroz a personalidades que se destacam e contribuem para o desenvolvimento do Ceará</p>
+                    <div class="image-frame horizontal-image">
+                        <a href="" target="_blank"><img src="/linha-do-tempo/assets/sereia-de-ouro-2017-Cct1_LBY.jpg" alt="Imagem de Maria da Penha sobre um palco recebendo o prêmio Sereia de Ouro ao lado de oito homens e, atrás dela, uma mulher"></a>
+                        <p class="legenda">Maria da Penha recebe o Troféu Sereia de Ouro</p>
+                    </div>
+                    <div class="image-frame horizontal-image">
+                        <a href="" target="_blank"><img src="/linha-do-tempo/assets/sereia-de-ouro-2-2017-AvfzoBCr.jpg" alt="Imagem de Maria da Penha segurando o prêmio Sereia de Ouro ao lado de amigos, sendo eles dois homens, sete mulheres e uma criança."></a>
+                        <p class="legenda">Maria da Penha com amigos durante o evento do Troféu Sereia de Ouro</p>
+                    </div>
+                </div>
+            </section>
+        
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>2019</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>De acordo com a Lei Maria da Penha (Lei nº 11.340/2006), autoridades policiais passam a poder afastar o agressor do lar em situações de risco atual ou iminente, nas hipóteses previstas pela legislação.</p>
+                </div>
+            </section>
+
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>2020</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3></h3>
+                    <p>A Lei nº 13.984, de 3 de Abril de 2020, altera o art. 22 da Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para obrigar o agressor a frequentar centro de educação e de reabilitação e a ter acompanhamento psicossocial.</p>
+                </div>
+            </section>
+        
+            <section class="chapter">
+                <div class="linha"></div>
+                <div class="timeline-item">
+                    <div class="ano">
+                    <div class="dot"></div>
+                    <h2>2025</h2>   
+                </div>
+                
+                <div class="texto">      
+                    <h3>21 de fevereiro de 2025</h3>
+                    <p>O STF estende a aplicação da Lei Maria da Penha a casais homoafetivos masculinos, travestis e mulheres transexuais em situação de vulnerabilidade nas relações domésticas.</p>
+                </div>
+
+                <div class="texto">      
+                    <h3>18 de setembro de 2025</h3>
+                    <p>A Lei nº 15.212 altera a ementa da Lei nº 11.340, de 7 de agosto de 2006, <strong>para denominá-la oficialmente Lei Maria da Penha</strong>.</p>
+                </div>
+            </section>
+
+        <!-- Fim do story-book -->
+        </section>
+
+  </body>
+</html>

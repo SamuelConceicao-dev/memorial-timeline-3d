@@ -104,7 +104,7 @@ atualizarRenderer(
 );
 
 // CARREGAMENTO DOS OBJETOS //
-loader.load('assets/Casa_Maria_da_Penha.glb', (glb) => {
+loader.load(`${import.meta.env.BASE_URL}assets/Casa_Maria_da_Penha.glb`, (glb) => {
     //console.log(gltf);
     glb.scene.traverse((child) => {
     if (child.isMesh) {
@@ -122,7 +122,7 @@ loader.load('assets/Casa_Maria_da_Penha.glb', (glb) => {
     scene.add(casa);
 });
 
-loader.load('assets/Teto_Maria_da_Penha.glb', (glb) => {
+loader.load(`${import.meta.env.BASE_URL}assets/Teto_Maria_da_Penha.glb`, (glb) => {
     teto = glb.scene;
     teto.rotation.y = THREE.MathUtils.degToRad(-90);
     teto.scale.setScalar(0.03);
@@ -130,14 +130,14 @@ loader.load('assets/Teto_Maria_da_Penha.glb', (glb) => {
     
 });
 
-loader.load('assets/Grade_Maria_da_Penha.glb', (glb) => {
+loader.load(`${import.meta.env.BASE_URL}assets/Grade_Maria_da_Penha.glb`, (glb) => {
     grade = glb.scene;
     grade.rotation.y = THREE.MathUtils.degToRad(-90);
     grade.scale.setScalar(0.03);
     scene.add(grade);
 });
 
-loader.load('assets/Telhado_Maria_da_Penha.glb', (glb) => {
+loader.load(`${import.meta.env.BASE_URL}assets/Telhado_Maria_da_Penha.glb`, (glb) => {
     telhado = glb.scene;
     telhado.rotation.y = THREE.MathUtils.degToRad(-90);
     telhado.scale.setScalar(0.03);
